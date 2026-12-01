@@ -24,8 +24,8 @@ export default async function Buchen({ searchParams }) {
           ))}
         </div>
         <div className="booking">
-          <CalEmbed calLink={`${user}/${current.calSlug}`} />
-          ) : (<p style={{ padding: 24 }}>Die Online-Buchung ist gerade nicht verfügbar.</p> )
+          {user ? (<CalEmbed calLink={`${user}/${current.calSlug}`} />
+          ) : (<p style={{ padding: 24 }}>Die Online-Buchung ist gerade nicht verfügbar.</p> )}
         </div>
       </main>
     </>
