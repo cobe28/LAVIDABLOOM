@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Header from "../../components/Header";
-import CalendlyEmbed from "../../components/CalendyEmbed";
+import CalendlyEmbed from "../../components/CalendlyEmbed";
 import { services } from "../../components/services";
 
 export const metadata = { title: "Termin buchen – LA VIDA BLOOM" };
