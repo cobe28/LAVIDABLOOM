@@ -14,10 +14,10 @@ export default function Home() {
       <main>
         <section className="hero">
           <div className="hero-media" aria-hidden="true">
-  {/* -Falls ich ein Video im Hintergrund haben möchte, kann ich das hier aktivieren. Momentan ist es deaktiviert, da es die Performance beeinträchtigen kann.
+  
     <video autoPlay muted loop playsInline preload="metadata" poster="/hero.jpg">
-      <source src="/hero.mp4" type="video/mp4" />
-    </video> */}
+      <source src="/davinci_person_l_uft_auf_einem_dschungelpfad_in_richtung_e.mp4" type="video/mp4" />
+    </video> 
   </div>
           <div className="wrap">
             <div className="skincare">Kosmetik &amp; Wellness · Ravensburg</div>

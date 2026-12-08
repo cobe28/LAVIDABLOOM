@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Header from "../../components/Header";
-import CalEmbed from "../../components/CalEmbed";
+import CalendlyEmbed from "../../components/CalendyEmbed";
 import { services } from "../../components/services";
 
 export const metadata = { title: "Termin buchen – LA VIDA BLOOM" };
@@ -8,7 +8,7 @@ export const metadata = { title: "Termin buchen – LA VIDA BLOOM" };
 export default async function Buchen({ searchParams }) {
   const { service } = await searchParams;
   const current = services.find((s) => s.slug === service) ?? services[0];
-  const user = process.env.NEXT_PUBLIC_CAL_USER;
+  const user = process.env.NEXT_PUBLIC_CALENDLY_USER;;
 
   return (
     <>
@@ -24,7 +24,7 @@ export default async function Buchen({ searchParams }) {
           ))}
         </div>
         <div className="booking">
-          {user ? (<CalEmbed calLink={`${user}/${current.calSlug}`} />
+          {user ? (<CalendlyEmbed url={`https://calendly.com/${user}/${current.calSlug}`} />
           ) : (<p style={{ padding: 24 }}>Die Online-Buchung ist gerade nicht verfügbar.</p> )}
         </div>
       </main>
