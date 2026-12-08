@@ -13,8 +13,14 @@ export default function Home() {
       <Header />
       <main>
         <section className="hero">
+          <div className="hero-media" aria-hidden="true">
+  {/* -Falls ich ein Video im Hintergrund haben möchte, kann ich das hier aktivieren. Momentan ist es deaktiviert, da es die Performance beeinträchtigen kann.
+    <video autoPlay muted loop playsInline preload="metadata" poster="/hero.jpg">
+      <source src="/hero.mp4" type="video/mp4" />
+    </video> */}
+  </div>
           <div className="wrap">
-            <div className="eyebrow">Kosmetik &amp; Wellness · Ravensburg</div>
+            <div className="skincare">Kosmetik &amp; Wellness · Ravensburg</div>
             <h1>Strahlende Haut. <em>Leichter</em> Körper.</h1>
             <p className="lead">Individuelle Gesichtsbehandlungen und brasilianische Lymphdrainage in ruhiger Atmosphäre – abgestimmt auf dich und deine Haut.</p>
             <div className="cta">
@@ -31,13 +37,13 @@ export default function Home() {
 
         <section id="leistungen">
           <Reveal className="wrap">
-            <div className="eyebrow">Leistungen</div>
+            <div className="skincare">Leistungen</div>
             <h2>Behandlungen, die wirken.</h2>
             <p className="lead">Von klassischer Gesichtspflege bis zur Körperbehandlung – jede Anwendung beginnt mit einem Gespräch.</p>
 
             <div className="feature">
               <div>
-                <div className="eyebrow">Signature-Behandlung</div>
+                <div className="skincare">Signature-Behandlung</div>
                 <h3>{signature.title}</h3>
                 <p className="lead" style={{ margin: 0 }}>{signature.text}</p>
                 <Link className="btn" href={`/buchen?service=${signature.slug}`}>Jetzt buchen →</Link>
@@ -67,7 +73,7 @@ export default function Home() {
 
         <section id="ablauf" className="band">
           <Reveal className="wrap">
-            <div className="eyebrow">Ablauf</div>
+            <div className="skincare">Ablauf</div>
             <h2>In drei Schritten zu deinem Termin.</h2>
             <div className="steps">
               <div className="step"><h3>Termin wählen</h3><p>Such dir online Behandlung, Tag und Uhrzeit aus.</p></div>
@@ -79,7 +85,7 @@ export default function Home() {
 
         <section>
           <Reveal className="wrap">
-            <div className="eyebrow">Stimmen</div>
+            <div className="skincare">Stimmen</div>
             <h2>Das sagen unsere Kundinnen.</h2>
             <div className="grid">
               {testimonials.map((t, i) => (
@@ -96,7 +102,7 @@ export default function Home() {
         <section id="faq" style={{ paddingTop: 0 }}>
           <Reveal className="wrap" >
             <div style={{ maxWidth: 760 }}>
-              <div className="eyebrow">FAQ</div>
+              <div className="skincare">FAQ</div>
               <h2>Häufige Fragen.</h2>
               {faqs.map((f) => (
                 <details key={f.q}><summary>{f.q}</summary><p>{f.a}</p></details>
@@ -108,7 +114,7 @@ export default function Home() {
         <section id="kontakt" className="band">
           <Reveal className="wrap contact">
             <div className="info">
-              <div className="eyebrow">Kontakt</div>
+              <div className="skincare">Kontakt</div>
               <h2>Wir freuen uns auf dich.</h2>
               <p className="lead">Fragen vor dem Termin? Ruf uns gerne an.</p>
               <p><b>Adresse</b>Musterstraße 1, 88212 Ravensburg</p>
