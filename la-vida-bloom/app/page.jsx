@@ -119,7 +119,7 @@ export default function Home() {
               <div className="skincare">Kontakt</div>
               <h2>Wir freuen uns auf dich.</h2>
               <p className="lead">Fragen vor dem Termin? Ruf uns gerne an.</p>
-              <p><b>Adresse</b>Münsterplatz 1, 88339 Bad Waldsee</p>
+              <p><b>Adresse</b>Münsterplatz 1, 88250 Weingarten</p>
               <p><b>Telefon</b><a href={`tel:${phone}`}>{phone || "Telefon"}</a></p>
               <p><b>Öffnungszeiten</b>Mo - Sa nach Vereinbarung</p>
             </div>
