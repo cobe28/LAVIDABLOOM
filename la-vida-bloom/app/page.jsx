@@ -1,12 +1,13 @@
 import Link from "next/link";
 import Header from "../components/Header";
 import Reveal from "../components/Reveal";
-import { services, testimonials, faqs } from "../components/services";
+import { testimonials, faqs } from "../components/services";
+import Leistungen from "../components/Leistungen";
 
 const phone = process.env.NEXT_PUBLIC_PHONE ?? "";
 
 export default function Home() {
-  const [signature, ...others] = services;
+ // const [signature, ...others] = services;
 
   return (
     <>
@@ -34,9 +35,9 @@ export default function Home() {
             </div>
           </div>
         </section>
-
-        <section id="leistungen">
-          <Reveal className="wrap">
+<Leistungen />
+       {/* <section id="leistungen">
+         <Reveal className="wrap">
             <div className="skincare">Leistungen</div>
             <h2>Behandlungen, die wirken.</h2>
             <p className="lead">Von klassischer Gesichtspflege bis zur Körperbehandlung – jede Anwendung beginnt mit einem Gespräch.</p>
@@ -69,7 +70,7 @@ export default function Home() {
               ))}
             </div>
           </Reveal>
-        </section>
+        </section> */}
 
         <section id="ablauf" className="band">
           <Reveal className="wrap">

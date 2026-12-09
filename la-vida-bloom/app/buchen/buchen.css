@@ -1,0 +1,23 @@
+.bk{padding-top:60px;padding-bottom:80px}
+.bk .booking{max-width:none;margin:0;min-height:0}
+
+.bk-step{display:flex;align-items:center;gap:14px;margin:44px 0 18px}
+.bk-step h3{font-size:1.5rem}
+.bk-num{width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--ink);display:grid;place-items:center;font-weight:600;font-size:.95rem;flex:none}
+
+.bk-groups{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.bk-group{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:22px}
+.bk-group h3{font-size:1.2rem;display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.bk-ic{width:34px;height:34px;border-radius:10px;background:var(--soft);display:grid;place-items:center;font-size:1rem}
+
+.bk-chips{display:flex;flex-wrap:wrap;gap:10px}
+.bk-chip{display:inline-flex;align-items:baseline;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);text-decoration:none;font-size:.92rem;transition:border-color .2s,transform .2s}
+.bk-chip small{color:var(--muted);font-size:.78rem}
+.bk-chip:hover{border-color:var(--accent);transform:translateY(-1px)}
+.bk-chip.on{background:var(--accent);border-color:var(--accent);font-weight:600}
+.bk-chip.on small{color:var(--ink);opacity:.75}
+
+.bk-summary{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:var(--soft);border-radius:20px;padding:18px 22px;margin-bottom:14px}
+.bk-summary small{display:block;color:var(--muted);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+.bk-summary b{font-family:var(--serif),serif;font-weight:400;font-size:1.4rem}
+.bk-meta{font-weight:600}
