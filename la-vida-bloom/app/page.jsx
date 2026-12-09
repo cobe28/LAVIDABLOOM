@@ -36,6 +36,7 @@ export default function Home() {
           </div>
         </section>
 <Leistungen />
+       //Alte Version (09.12.2026)
        {/* <section id="leistungen">
          <Reveal className="wrap">
             <div className="skincare">Leistungen</div>
@@ -118,9 +119,9 @@ export default function Home() {
               <div className="skincare">Kontakt</div>
               <h2>Wir freuen uns auf dich.</h2>
               <p className="lead">Fragen vor dem Termin? Ruf uns gerne an.</p>
-              <p><b>Adresse</b>Musterstraße 1, 88212 Ravensburg</p>
+              <p><b>Adresse</b>Münsterplatz 1, 88339 Bad Waldsee</p>
               <p><b>Telefon</b><a href={`tel:${phone}`}>{phone || "Telefon"}</a></p>
-              <p><b>Öffnungszeiten</b>Di–Fr 9–18 Uhr · Sa nach Vereinbarung</p>
+              <p><b>Öffnungszeiten</b>Mo - Sa nach Vereinbarung</p>
             </div>
             <div className="cta-card">
               <h3>Dein Termin in wenigen Klicks</h3>
