@@ -37,8 +37,8 @@ export default function Home() {
           </div>
         </section>
 <Leistungen />
-       //Alte Version (09.12.2026)
-       {/* <section id="leistungen">
+       {/*Alte Version (09.12.2026)
+        <section id="leistungen">
          <Reveal className="wrap">
             <div className="skincare">Leistungen</div>
             <h2>Behandlungen, die wirken.</h2>
