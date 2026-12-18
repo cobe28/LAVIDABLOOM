@@ -1,4 +1,5 @@
 import "./SocialLinks.css";
+import { reviewsUrl } from "./google";
 
 // ======================================================================
 // HIER trägst du deine Profil-Adressen ein. Leer lassen ("") = Icon wird ausgeblendet.
@@ -24,6 +25,15 @@ const links = [
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+      </svg>
+    ),
+  },
+  {
+    name: "Google-Bewertungen",
+    href: reviewsUrl,
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M17.66 6.34A8 8 0 1 0 20 12H12" />
       </svg>
     ),
   },

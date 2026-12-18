@@ -4,6 +4,8 @@ import Reveal from "../components/Reveal";
 import { testimonials, faqs } from "../components/services";
 import Leistungen from "../components/Leistungen";
 import SocialLinks from "../components/SocialLinks";
+import GoogleRating from "../components/GoogleRating";
+import ReviewCta from "../components/ReviewCta";
 
 const phone = process.env.NEXT_PUBLIC_PHONE ?? "";
 
@@ -97,8 +99,11 @@ export default function Home() {
                   <p>{t.text}</p>
                   <small>{t.name}</small>
                 </div>
+                
               ))}
             </div>
+            <GoogleRating />
+            {/* <ReviewCta /> */}
           </Reveal>
         </section>
 
@@ -123,6 +128,7 @@ export default function Home() {
               <p><b>Adresse</b>Münsterplatz 1, 88250 Weingarten</p>
               <p><b>Telefon</b><a href={`tel:${phone}`}>{phone || "Telefon"}</a></p>
               <p><b>Öffnungszeiten</b>Mo - Sa nach Vereinbarung</p>
+              <p><GoogleRating /></p>
               <p><b>Folge uns</b></p>
               <SocialLinks />
             </div>
@@ -139,6 +145,7 @@ export default function Home() {
         <div className="wrap">
           <span>© {new Date().getFullYear()} LA VIDA BLOOM · Ravensburg</span>
           <SocialLinks />
+          <GoogleRating />
           <span><a href="#">Impressum</a> · <a href="#">Datenschutz</a></span>
         </div>
       </footer>

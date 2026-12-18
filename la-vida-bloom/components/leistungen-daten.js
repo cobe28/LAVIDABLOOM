@@ -17,7 +17,7 @@ export const signatures = [
   {
     slug: "korean-skincare",
     icon: "✨",
-    title: "Korean Skincare",
+    title: "K-Facial & Glass Skin",
     tagline: "Das Glass-Skin-Ritual für ruhige, strahlende Haut",
     text: "Mehrstufige Pflege nach koreanischer Methode – sanft, feuchtigkeitsspendend und auf deinen Hauttyp abgestimmt.",
     treatments: [

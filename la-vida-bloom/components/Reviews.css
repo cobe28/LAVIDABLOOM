@@ -1,0 +1,12 @@
+.grating{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-size:.9rem;color:var(--ink)}
+.grating:hover b{text-decoration:underline}
+.gstars{position:relative;display:inline-block;color:var(--line);letter-spacing:2px;line-height:1;font-size:1.05rem}
+.gstars-fg{position:absolute;left:0;top:0;overflow:hidden;white-space:nowrap;color:var(--accent)}
+
+.rcta{margin-top:36px;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:32px;max-width:720px}
+.rcta h3{font-size:1.6rem;margin-bottom:10px}
+.rcta p{color:var(--muted);margin:0 0 16px}
+.rcta textarea{width:100%;min-height:110px;resize:vertical;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:16px}
+.rcta textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.rcta .rcta-note{font-size:.82rem;margin:14px 0 0}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
