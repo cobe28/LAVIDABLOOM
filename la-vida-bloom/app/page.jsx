@@ -92,7 +92,7 @@ export default function Home() {
         <section>
           <Reveal className="wrap">
             <div className="skincare">Stimmen</div>
-            <h2>Das sagen unsere Kundinnen.</h2>
+            <h2>Das sagen meine Kundinnen.</h2>
             {/*<div className="grid">
               {testimonials.map((t, i) => (
                 <div className="quote" key={i}>
@@ -148,7 +148,7 @@ export default function Home() {
           <span>© {new Date().getFullYear()} LA VIDA BLOOM · Ravensburg</span>
           <SocialLinks />
           <GoogleRating />
-          <span><a href="#">Impressum</a> · <a href="#">Datenschutz</a></span>
+          <span><Link href="/impressum">Impressum</Link> · <a href="#">Datenschutz</a></span>
         </div>
       </footer>
     </>
