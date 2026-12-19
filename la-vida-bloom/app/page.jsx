@@ -148,7 +148,7 @@ export default function Home() {
           <span>© {new Date().getFullYear()} LA VIDA BLOOM · Ravensburg</span>
           <SocialLinks />
           <GoogleRating />
-          <span><Link href="/impressum">Impressum</Link> · <a href="#">Datenschutz</a></span>
+          <span><Link href="/impressum">Impressum</Link> · <Link href="/datenschutz">Datenschutz</Link></span>
         </div>
       </footer>
     </>
