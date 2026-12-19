@@ -1,0 +1,21 @@
+.tslider{position:relative;margin-top:36px}
+.ttrack{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:2px}
+.ttrack::-webkit-scrollbar{display:none}
+.ttrack:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:12px}
+
+/* Desktop: genau 3 Karten sichtbar. Handy: 1 Karte, die nächste schaut als Hinweis heraus 
+calc((100% - 36px) / 3): Mit / 4 und - 54px würden 4 Karten sichtbar. Die 36 px sind zwei Abstände zu je 18 px, bei vier Karten wären es drei Abstände.
+
+@media(max-width:820px){ .tquote{flex-basis:85% } }: Mit 100% ist am Handy genau eine Karte ohne Anschnitt sichtbar. */
+.tquote{margin:0;flex:0 0 calc((100% - 36px) / 3);scroll-snap-align:start}
+.tquote blockquote{margin:0}
+@media(max-width:820px){.tquote{flex-basis:85%}}
+
+.tnav{display:flex;justify-content:flex-end;gap:10px;margin-top:16px}
+.tbtn{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:background .2s,border-color .2s}
+.tbtn:hover:not(:disabled){background:var(--accent);border-color:var(--accent)}
+.tbtn:disabled{opacity:.35;cursor:default}
+.tbtn svg{width:20px;height:20px}
+
+.stimmen-note{font-size:.85rem;color:var(--muted);margin:16px 0 0}
+.stimmen-note a{color:var(--ink)}

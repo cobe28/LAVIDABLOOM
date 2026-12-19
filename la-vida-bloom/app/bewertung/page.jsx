@@ -2,6 +2,7 @@ import Header from "../../components/Header";
 import ReviewCta from "../../components/ReviewCta";
 import { writeReviewUrl } from "../../components/google";
 
+
 // Versteckte Seite: nirgends verlinkt, für Suchmaschinen gesperrt (noindex).
 // Das Studio schickt den Link nach der Behandlung: https://DEINE-DOMAIN/bewertung
 export const metadata = {

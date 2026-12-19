@@ -17,12 +17,12 @@ export const services = [
 ];
 
 // PLATZHALTER: durch echte Kundenstimmen (mit Einverständnis) ersetzen oder den Abschnitt löschen.
-export const testimonials = [
+{/*export const testimonials = [
   { text: "Beispieltext: Hier erscheint später eine echte Kundenstimme.", name: "Name" },
   { text: "Beispieltext: Hier erscheint später eine echte Kundenstimme.", name: "Name" },
   { text: "Beispieltext: Hier erscheint später eine echte Kundenstimme.", name: "Name" },
 ];
-
+*/}
 export const faqs = [
   { q: "Wie läuft eine Lymphdrainage ab?", a: "Nach einem kurzen Gespräch behandelst du in entspannter Position. Mit sanften, fließenden Bewegungen wird der Lymphfluss angeregt." },
   { q: "Wie oft sollte ich kommen?", a: "Das hängt von deinem Ziel ab. Wir besprechen vorab, ob Einzeltermine oder eine Serie sinnvoll sind." },

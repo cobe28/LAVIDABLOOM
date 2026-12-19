@@ -6,8 +6,9 @@ import Leistungen from "../components/Leistungen";
 import SocialLinks from "../components/SocialLinks";
 import GoogleRating from "../components/GoogleRating";
 import ReviewCta from "../components/ReviewCta";
+import Testimonials from "../components/Testimonials";
 
-const phone = process.env.NEXT_PUBLIC_PHONE ?? "";
+const phone = process.env.NEXT_PUBLIC_PHONE ?? "01735681824";
 
 export default function Home() {
  // const [signature, ...others] = services;
@@ -92,7 +93,7 @@ export default function Home() {
           <Reveal className="wrap">
             <div className="skincare">Stimmen</div>
             <h2>Das sagen unsere Kundinnen.</h2>
-            <div className="grid">
+            {/*<div className="grid">
               {testimonials.map((t, i) => (
                 <div className="quote" key={i}>
                   <div className="stars">★★★★★</div>
@@ -101,7 +102,8 @@ export default function Home() {
                 </div>
                 
               ))}
-            </div>
+            </div>*/}
+            <Testimonials />
             <GoogleRating />
             {/* <ReviewCta /> */}
           </Reveal>
