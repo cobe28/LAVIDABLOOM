@@ -7,21 +7,23 @@
 // signature  = muss zum "slug" in leistungen-daten.js passen
 // urlSlug    = Teil der Adresse: /leistungen/<urlSlug>
 // image      = optional, z. B. "/leistungen/lymphdrainage.jpg" (Datei in public/leistungen/ ablegen)
-// ======================================================================
+// metaTitle  = Meta-Title für Google, max. 60 Zeichen
+// metaDescription = Meta-Description für Google, max. 160 Zeichen  
+//======================================================================
 
 export const seiten = [
   {
     urlSlug: "k-facial-ravensburg",
     signature: "korean-skincare",
-    metaTitle: "K-Facial in Ravensburg | Korean Skincare | LA VIDA BLOOM",
+    metaTitle: "K-Facial in Ravensburg Weingarten Korean Skincare LA VIDA BLOOM",
     metaDescription:
-      "K-Facial in Ravensburg: sanfte Gesichtsbehandlung nach koreanischer Methode für ruhige, gepflegte Haut. Jetzt online Termin buchen.",
+      "K-Facial in Ravensburg, Weingarten, Oberschwaben, Bodensee: sanfte Gesichtsbehandlung nach koreanischer Methode für ruhige, gepflegte Haut.",
     eyebrow: "Korean Skincare",
-    h1: "K-Facial in Ravensburg",
+    h1: "K-Facial & Glassskin",
     lead:
       "Das K-Facial verbindet sanfte Reinigung, mehrstufige Pflege und Massage zu einem Ritual für gut durchfeuchtete, ruhige Haut – inspiriert von der koreanischen Hautpflege und dem Ideal der „Glass Skin“.",
-    image: "",
-    imageAlt: "K-Facial Behandlung bei LA VIDA BLOOM in Ravensburg",
+    image: "/public/leistungen/692fce78a3791da9e2acd3bac5b46296.jpg",
+    imageAlt: "K-Facial Behandlung bei LA VIDA BLOOM in Weingarten",
     steps: [
       { title: "Hautanalyse & Beratung", text: "Wir sprechen über deine Haut und deine Wünsche und wählen passende Produkte aus." },
       { title: "Doppelte Reinigung", text: "Ein milder Reinigungsschritt in zwei Stufen entfernt Make-up, Sonnenschutz und Hautunreinheiten schonend." },
@@ -29,7 +31,7 @@ export const seiten = [
       { title: "Massage & Abschluss", text: "Eine sanfte Gesichtsmassage, Abschlusspflege und Sonnenschutz runden das Ritual ab." },
     ],
     benefits: [
-      { title: "Frische & Feuchtigkeit", text: "Die Haut fühlt sich nach der Behandlung weich und gepflegt an." },
+      { title: "Frische & Feuchtigkeit", text: "Die Haut fühlt sich nach der Behandlung weich und frisch an." },
       { title: "Sanft zur Haut", text: "Schonende Produkte und Techniken, abgestimmt auf deinen Hauttyp." },
       { title: "Pflege-Tipps für zu Hause", text: "Du erfährst, wie du die Wirkung mit einer einfachen Routine verlängerst." },
       { title: "Zeit für dich", text: "Eine ruhige Auszeit mit Massage und Entspannung." },
