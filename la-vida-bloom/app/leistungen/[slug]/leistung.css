@@ -1,9 +1,6 @@
 .lsec{padding:64px 0}
 .lhero{padding:64px 0 48px;position:relative;overflow:hidden}
 .lhero::before{content:"";position:absolute;width:560px;height:560px;right:-160px;top:-140px;border-radius:50%;background:radial-gradient(circle,var(--soft),transparent 68%);z-index:-1}
-.lhero-grid{display:grid;gap:40px;align-items:center}
-.lhero-grid.has-media{grid-template-columns:1.2fr .8fr}
-@media(max-width:820px){.lhero-grid.has-media{grid-template-columns:1fr}}
 .lcrumb{font-size:.85rem;color:var(--muted);margin-bottom:22px}
 .lcrumb a{color:var(--muted);text-decoration:none}
 .lcrumb a:hover{color:var(--ink)}
@@ -11,7 +8,6 @@
 .lhero .lead{font-size:1.1rem}
 .lchips{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}
 .lchip{padding:8px 16px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:.88rem}
-.lmedia{position:relative;aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:var(--soft)}
 
 .ltreat-list{margin-top:32px;max-width:820px}
 .band .trow{background:var(--bg)}
@@ -23,3 +19,27 @@
 .lcta h2{margin-bottom:12px}
 .lmore{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:center;align-items:center;margin-top:28px;font-size:.92rem;color:var(--muted)}
 .lmore a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--accent)}
+
+/* ===== Hero mit Bild: rechte Seite bis zum Bildschirmrand =====
+   Hier änderst du Größe und Form des Bildes: */
+.lhero.has-media{
+  --media-width: 44%;          /* Breite des Bildes (Desktop) */
+  --media-min-h: 480px;        /* Mindesthöhe des Heros */
+  --media-radius: 0;           /* Ecken, z. B. "48px 0 0 48px" = links abgerundet */
+  display:grid;
+  grid-template-columns:1fr var(--media-width);
+  padding:0;
+  align-items:stretch;
+  min-height:var(--media-min-h);
+}
+.lhero.has-media::before{display:none}
+.lhero-text{align-self:center}
+.lhero.has-media .lhero-text{
+  padding:72px 40px 64px max(22px, calc((100vw - 1080px) / 2 + 22px));
+}
+.lmedia{position:relative;min-height:320px;background:var(--soft);overflow:hidden;border-radius:var(--media-radius,0)}
+@media(max-width:820px){
+  .lhero.has-media{grid-template-columns:1fr;min-height:0}
+  .lhero.has-media .lhero-text{padding:48px 22px 32px}
+  .lmedia{min-height:320px;border-radius:0}
+}

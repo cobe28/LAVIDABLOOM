@@ -47,32 +47,40 @@ export default async function Leistung({ params }) {
     <>
       <Header />
       <main>
-        {/* Hero */}
-        <section className="lhero">
-          <div className={`wrap lhero-grid${s.image ? " has-media" : ""}`}>
-            <div>
-              <nav className="lcrumb" aria-label="Breadcrumb">
-                <Link href="/">Start</Link> / <Link href="/#leistungen">Leistungen</Link> / {sig.title}
-              </nav>
-              <div className="eyebrow">{s.eyebrow}</div>
-              <h1>{s.h1}</h1>
-              <p className="lead">{s.lead}</p>
-              <div className="lchips">
-                {dauer && <span className="lchip">⏱ {dauer}</span>}
-                <span className="lchip">📍 Ravensburg</span>
-                <span className="lchip">Online buchbar</span>
-              </div>
-              <div className="cta">
-                <Link className="btn" href={`/buchen?service=${first.slug}#termin`}>Termin buchen →</Link>
-                <a className="btn ghost" href="#behandlungen">Behandlungen ansehen</a>
-              </div>
+        {/* Hero: mit Bild = Text links, Bild rechts bis zum Bildschirmrand */}
+        <section
+          className={`lhero${s.image ? " has-media" : ""}`}
+          style={s.image ? { "--media-pos": s.imagePosition || "center" } : undefined}
+        >
+          <div className={s.image ? "lhero-text" : "wrap lhero-text"}>
+            <nav className="lcrumb" aria-label="Breadcrumb">
+              <Link href="/">Start</Link> / <Link href="/#leistungen">Leistungen</Link> / {sig.title}
+            </nav>
+            <div className="eyebrow">{s.eyebrow}</div>
+            <h1>{s.h1}</h1>
+            <p className="lead">{s.lead}</p>
+            <div className="lchips">
+              {dauer && <span className="lchip">⏱ {dauer}</span>}
+              <span className="lchip">📍 Ravensburg</span>
+              <span className="lchip">Online buchbar</span>
             </div>
-            {s.image && (
-              <div className="lmedia">
-                <Image src={s.image} alt={s.imageAlt} fill priority sizes="(max-width: 820px) 100vw, 40vw" style={{ objectFit: "cover" }} />
-              </div>
-            )}
+            <div className="cta">
+              <Link className="btn" href={`/buchen?service=${first.slug}#termin`}>Termin buchen →</Link>
+              <a className="btn ghost" href="#behandlungen">Behandlungen ansehen</a>
+            </div>
           </div>
+          {s.image && (
+            <div className="lmedia">
+              <Image
+                src={s.image}
+                alt={s.imageAlt}
+                fill
+                priority
+                sizes="(max-width: 820px) 100vw, 45vw"
+                style={{ objectFit: "cover", objectPosition: "var(--media-pos, center)" }}
+              />
+            </div>
+          )}
         </section>
 
         {/* Ablauf */}

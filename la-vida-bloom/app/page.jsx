@@ -21,9 +21,10 @@ export default function Home() {
         <section className="hero">
           <div className="hero-media" aria-hidden="true">
   
-    <video autoPlay muted loop playsInline preload="metadata" poster="/hero.jpg">
+    {/*<video autoPlay muted loop playsInline preload="metadata" poster="/hero.jpg">
       <source src="/davinci_person_l_uft_auf_einem_dschungelpfad_in_richtung_e.mp4" type="video/mp4" />
-    </video> 
+    </video> */}
+
   </div>
           <div className="wrap">
             

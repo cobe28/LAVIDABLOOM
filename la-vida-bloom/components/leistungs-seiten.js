@@ -22,7 +22,7 @@ export const seiten = [
     h1: "K-Facial & Glassskin",
     lead:
       "Das K-Facial verbindet sanfte Reinigung, mehrstufige Pflege und Massage zu einem Ritual für gut durchfeuchtete, ruhige Haut – inspiriert von der koreanischen Hautpflege und dem Ideal der „Glass Skin“.",
-    image: "/public/leistungen/692fce78a3791da9e2acd3bac5b46296.jpg",
+    image: "/leistungen/KSkinGlass.png",
     imageAlt: "K-Facial Behandlung bei LA VIDA BLOOM in Weingarten",
     steps: [
       { title: "Hautanalyse & Beratung", text: "Wir sprechen über deine Haut und deine Wünsche und wählen passende Produkte aus." },
@@ -106,8 +106,8 @@ export const seiten = [
     h1: "Maderotherapie in Ravensburg",
     lead:
       "Bei der Maderotherapie arbeiten wir mit speziell geformten Holzwerkzeugen. Rollen, Gleiten und Kneten sorgen für eine kräftige, formende Massage von Körper oder Gesicht.",
-    image: "",
-    imageAlt: "Maderotherapie mit Holzwerkzeugen bei LA VIDA BLOOM in Ravensburg",
+    image: "/leistungen/madero.jpg",
+    imageAlt: "Maderotherapie bei LA VIDA BLOOM in Ravensburg",
     steps: [
       { title: "Gespräch & Zielbereiche", text: "Wir besprechen deine Wünsche und legen die Bereiche fest, die wir behandeln." },
       { title: "Aufwärmen", text: "Mit Öl und den Händen bereiten wir Haut und Gewebe auf die Behandlung vor." },
