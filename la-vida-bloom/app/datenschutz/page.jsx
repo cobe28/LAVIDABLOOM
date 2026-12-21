@@ -50,9 +50,14 @@ export default function Datenschutz() {
         </p>
         <p>
           Zweck ist der sichere und stabile Betrieb der Webseite. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO
-          (berechtigtes Interesse an einem sicheren Betrieb). Die Daten werden nach [Speicherdauer laut Vercel prüfen] gelöscht.
-          Mit Vercel besteht [ein Auftragsverarbeitungsvertrag – bitte abschließen und prüfen]. Eine Übermittlung in die USA
-          stützt sich auf [EU-US Data Privacy Framework bzw. Standardvertragsklauseln – bitte beim Anbieter prüfen].
+          (berechtigtes Interesse an einem sicheren Betrieb). Die Daten werden nach 30 Tagen gelöscht.
+        </p>
+        <p>
+          Für die Datenübermittlung in die USA stützt sich Vercel 
+          auf den Angemessenheitsbeschluss der Europäischen Kommission zum EU-U.S. Data Privacy Framework (DPF) gemäß Art. 45 
+          DSGVO, unter dem Vercel zertifiziert ist. Ergänzend und für den Fall, dass der Angemessenheitsbeschluss nicht greifen sollte, 
+          haben wir mit Vercel einen Vertrag zur Auftragsverarbeitung (Data Processing Addendum) nach Art. 28 DSGVO einschließlich der 
+          aktuellen EU-Standardvertragsklauseln (SCC) gemäß Art. 46 Abs. 2 lit. c DSGVO abgeschlossen, um ein angemessenes Datenschutzniveau vertraglich abzusichern.
         </p>
 
         <h3>4. Cookies und Speicherung im Endgerät</h3>
@@ -86,9 +91,11 @@ export default function Datenschutz() {
           gesetzliche Aufbewahrungsfristen es verlangen.
         </p>
         <p>
-          Eine Datenübermittlung in die USA stützt sich auf [EU-US Data Privacy Framework bzw. Standardvertragsklauseln – bitte
-          bei Calendly prüfen]. Mit Calendly besteht [ein Auftragsverarbeitungsvertrag – bitte abschließen und prüfen].
-          Weitere Informationen finden Sie in der Datenschutzerklärung von Calendly.
+          Eine Datenübermittlung in die USA stützt sich auf den Angemessenheitsbeschluss der Europäischen Kommission zum EU-U.S. 
+          Data Privacy Framework (DPF) gemäß Art. 45 DSGVO, unter dem Calendly zertifiziert ist, sowie ergänzend auf die 
+          Standardvertragsklauseln der Europäischen Kommission (Art. 46 Abs. 2 lit. c DSGVO). Mit Calendly besteht ein 
+          Auftragsverarbeitungsvertrag (Data Processing Addendum) gemäß Art. 28 DSGVO. Weitere Informationen finden Sie in der 
+          Datenschutzerklärung von Calendly unter: https://calendly.com/legal/privacy-notice.
         </p>
 
         <h3>7. Bewertungen (Google) und Kundenstimmen</h3>

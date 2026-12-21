@@ -8,6 +8,7 @@ import GoogleRating from "../components/GoogleRating";
 import ReviewCta from "../components/ReviewCta";
 import Testimonials from "../components/Testimonials";
 
+export const metadata = { alternates: { canonical: "/" } };
 const phone = process.env.NEXT_PUBLIC_PHONE ?? "01735681824";
 
 export default function Home() {
@@ -25,8 +26,8 @@ export default function Home() {
     </video> 
   </div>
           <div className="wrap">
-            <div className="skincare">Kosmetik &amp; Wellness · Ravensburg</div>
-            <h1>Strahlende Haut. <em>Leichter</em> Körper.</h1>
+            
+            <h1><em>Strahlende</em> Haut. <em>Leichter</em> Körper.</h1>
             <p className="lead">Individuelle Gesichtsbehandlungen und brasilianische Lymphdrainage in ruhiger Atmosphäre – abgestimmt auf dich und deine Haut.</p>
             <div className="cta">
               <Link className="btn" href="/buchen">Online Termin buchen →</Link>

@@ -2,6 +2,7 @@ import Link from "next/link";
 import Reveal from "./Reveal";
 import { signatures, more } from "./leistungen-daten";
 import "./Leistungen.css";
+import { seitenUrl } from "./leistungs-seiten";
 
 export default function Leistungen() {
   return (
@@ -15,6 +16,7 @@ export default function Leistungen() {
           {signatures.map((s, i) => (
             <article className="sig" key={s.slug}>
               <div className="sig-intro">
+                <Link className="sig-more" href={seitenUrl(s.slug)}>Mehr erfahren →</Link>
                 <span className="sig-no">0{i + 1}</span>
                 <div className="eyebrow">Signature</div>
                 <h3>{s.title}</h3>

@@ -26,6 +26,7 @@
   .trow{flex-wrap:wrap}
   .tmeta{order:3}
 }
+.sig-more{display:inline-block;margin-top:8px;font-weight:600;text-decoration:none;border-bottom:2px solid var(--accent)}
 
 /* .sig{ … padding:36px } ändert die Innenabstände der Panels.
  .sig:nth-child(even) färbt jedes zweite Panel in der weichen Beigefarbe ein. Lösche die Zeile, wenn alle Panels weiß sein sollen.

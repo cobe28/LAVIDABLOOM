@@ -5,7 +5,7 @@ import { reviewsUrl } from "./google";
 // HIER trägst du deine Profil-Adressen ein. Leer lassen ("") = Icon wird ausgeblendet.
 // ======================================================================
 const INSTAGRAM_URL = "https://www.instagram.com/la_vida_bloom/";
-const TIKTOK_URL = "https://www.tiktok.com/@DEIN_NAME";
+const TIKTOK_URL = "https://www.tiktok.com/@tugbacooban";
 
 const links = [
   {
